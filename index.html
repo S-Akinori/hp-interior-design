@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="照明とインテリアのバランスを整え、毎日がちょっと心地よくなる空間づくりをサポートします。照明アドバイザー×インテリアコーディネーター「あかりといろ」">
+  <title>あかりといろ｜照明とインテリアで暮らしごこちをデザインします</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ======================================
+       HEADER
+       ====================================== -->
+  <header id="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <span class="logo-en">akari to iro</span>
+        <span class="logo-ja">あかりといろ</span>
+      </a>
+      <nav class="header-nav">
+        <a href="services.html">サービス</a>
+        <a href="cases.html">施工事例</a>
+        <a href="profile.html">プロフィール</a>
+        <a href="#faq">よくある質問</a>
+      </nav>
+      <a href="contact.html" class="header-cta">LINEで相談する</a>
+      <button class="hamburger" id="hamburger" aria-label="メニューを開く" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ======================================
+       MOBILE MENU
+       ====================================== -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav>
+      <a href="services.html"    class="mobile-link">サービス</a>
+      <a href="cases.html"       class="mobile-link">施工事例</a>
+      <a href="profile.html"     class="mobile-link">プロフィール</a>
+      <a href="#faq"             class="mobile-link">よくある質問</a>
+      <a href="contact.html"     class="mobile-link mobile-link--cta">LINEで相談する</a>
+    </nav>
+  </div>
+
+  <!-- ======================================
+       HERO
+       ====================================== -->
+  <section class="hero" id="top">
+    <div class="hero-bg">
+      <div class="hero-glow"></div>
+      <div class="hero-rays"></div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <span class="hero-label anim-hero" style="--i:1">Lighting &amp; Interior Coordinate</span>
+      <h1 class="hero-title anim-hero" style="--i:2">
+        照明とインテリアで<br>
+        <em class="hero-em">暮らしごこち</em>を<br>
+        デザインします
+      </h1>
+      <p class="hero-body anim-hero" style="--i:3">
+        光の角度、色の温度。<br>見えないところで、空間の居心地は決まっています。
+      </p>
+      <div class="hero-actions anim-hero" style="--i:4">
+        <a href="#contact" class="btn btn--warm">まずは相談する</a>
+        <a href="#services" class="btn btn--ghost">サービスを見る</a>
+      </div>
+    </div>
+
+    <div class="scroll-cue anim-hero" style="--i:5" aria-hidden="true">
+      <span class="scroll-cue__label">Scroll</span>
+      <span class="scroll-cue__line"></span>
+    </div>
+  </section>
+
+  <!-- ======================================
+       PAIN POINTS
+       ====================================== -->
+  <section class="pain" id="about">
+    <div class="container">
+      <header class="section-head reveal">
+        <span class="section-kicker">こんなお悩みはありませんか？</span>
+        <h2 class="section-title">「なんかチグハグ…」<br>その原因は、照明にあるかもしれません</h2>
+      </header>
+
+      <div class="pain-grid">
+        <article class="pain-card reveal" style="--reveal-delay:0ms">
+          <div class="pain-icon" aria-hidden="true">
+            <svg viewBox="0 0 56 56" fill="none">
+              <circle cx="28" cy="30" r="16" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M28 22v9l5 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M14 14L10 10M42 14l4-4M28 10V6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>照明の図面を渡されても<br>ピンとこない</h3>
+          <p>間取りや設備は決まったのに、照明だけは後回し。「これで大丈夫？」と不安なまま判断していませんか。</p>
+        </article>
+
+        <article class="pain-card reveal" style="--reveal-delay:130ms">
+          <div class="pain-icon" aria-hidden="true">
+            <svg viewBox="0 0 56 56" fill="none">
+              <rect x="10" y="10" width="15" height="15" rx="3" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="31" y="10" width="15" height="15" rx="3" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="10" y="31" width="15" height="15" rx="3" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M31 38.5h15M38.5 31v15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>インテリアと照明の<br>調和がとれるか不安</h3>
+          <p>家具や壁紙は気に入ったものを選んだのに、なんとなくチグハグ。そのモヤモヤの原因を言葉にできずにいる。</p>
+        </article>
+
+        <article class="pain-card reveal" style="--reveal-delay:260ms">
+          <div class="pain-icon" aria-hidden="true">
+            <svg viewBox="0 0 56 56" fill="none">
+              <path d="M28 12L11 24v22h11V34h12v12h11V24L28 12z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>完成したけど<br>なんか落ち着かない</h3>
+          <p>住んでみると、なんとなく落ち着かない。理想とちょっとずれている。そのモヤモヤをずっと抱えたまま暮らしている。</p>
+        </article>
+      </div>
+
+      <div class="pain-resolve reveal">
+        <p>そのお悩み、<strong>照明とインテリアを同時に整える</strong>ことで<br>解決できるかもしれません。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================
+       SERVICES
+       ====================================== -->
+  <section class="services" id="services">
+    <div class="container">
+      <header class="section-head reveal">
+        <span class="section-kicker">Services</span>
+        <h2 class="section-title">できること</h2>
+      </header>
+
+      <!-- Service 1 -->
+      <div class="service-block reveal">
+        <figure class="service-fig">
+          <div class="service-img service-img--warm">
+            <div class="service-img__glow"></div>
+            <span class="img-note">※ 実際の施工写真に差し替えます</span>
+          </div>
+        </figure>
+        <div class="service-body">
+          <span class="service-badge service-badge--warm">あかり</span>
+          <h3>照明・クロス・カーテンを<br>トータルでコーディネート</h3>
+          <p>「後回し」になりがちな暮らしの仕上げを、プロの目線でまとめてご提案。照明の角度・色温度・数量から、壁紙・カーテンの素材感まで、空間全体のバランスを整えます。</p>
+          <ul class="service-list">
+            <li>照明計画・器具の選定</li>
+            <li>クロス・カーテンの提案</li>
+            <li>工務店・施工業者との調整サポート</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="service-block service-block--rev reveal">
+        <figure class="service-fig">
+          <div class="service-img service-img--cool">
+            <div class="service-img__glow"></div>
+            <span class="img-note">※ 実際の施工写真に差し替えます</span>
+          </div>
+        </figure>
+        <div class="service-body">
+          <span class="service-badge service-badge--cool">いろ</span>
+          <h3>家具まで含めた<br>空間づくりの提案</h3>
+          <p>照明を整えるだけでなく、家具・ラグ・小物まで含めたインテリアのトータルコーディネート。「なんとなくこうしたい」という曖昧なイメージを、具体的な提案としてカタチにします。</p>
+          <ul class="service-list">
+            <li>家具・ラグ・クッションの選定</li>
+            <li>レイアウト・動線の提案</li>
+            <li>予算に合わせた現実的なプランニング</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================
+       PROFILE
+       ====================================== -->
+  <section class="profile" id="profile">
+    <div class="container">
+      <div class="profile-grid">
+
+        <div class="profile-visual reveal">
+          <div class="profile-photo">
+            <div class="profile-photo__inner">
+              <span class="img-note">※ プロフィール写真に差し替えます</span>
+            </div>
+          </div>
+          <div class="profile-nameplate">
+            <span class="profile-nameplate__en">akari to iro</span>
+            <span class="profile-nameplate__ja">あかりといろ</span>
+          </div>
+        </div>
+
+        <div class="profile-content">
+          <header class="section-head section-head--left reveal">
+            <span class="section-kicker">Profile</span>
+            <h2 class="section-title">1,000組以上の照明提案を経験した<br>コーディネーターです</h2>
+          </header>
+
+          <p class="profile-lead reveal">
+            照明は「ただ明るければいい」と思っていませんか？実は、多くの住宅で照明は後回し。せっかくのインテリアが「なんかチグハグ…」になってしまうことも珍しくありません。
+          </p>
+          <p class="profile-sub reveal">
+            私は照明アドバイザー×インテリアコーディネーターとして、現場・施工・予算感まで熟知した上で、お客様の「なんとなくこうしたい」を丁寧にカタチにします。
+          </p>
+
+          <div class="timeline reveal" id="timeline">
+            <div class="timeline-line"></div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div>
+                <span class="timeline-label">キャリアスタート</span>
+                <p>サッシメーカーで建材・窓まわりの知識を習得</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div>
+                <span class="timeline-label">インテリア提案</span>
+                <p>ハウスメーカーにてお客様へのインテリア提案を担当</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div>
+                <span class="timeline-label">照明の専門家へ</span>
+                <p>パナソニックショールームで 1,000組以上の照明提案を経験</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot timeline-dot--now"></div>
+              <div>
+                <span class="timeline-label">独立</span>
+                <p>「あかりといろ」として独立。照明×インテリアのトータル提案を開始</p>
+              </div>
+            </div>
+          </div>
+
+          <blockquote class="profile-quote reveal">
+            <p>屋号の「あかりといろ」は、「あかり＝照明」「いろ＝インテリア」。<br>十人十色の理想を、照らす存在でありたいという想いを込めています。</p>
+          </blockquote>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================
+       CASE STUDIES
+       ====================================== -->
+  <section class="cases" id="cases">
+    <div class="container">
+      <header class="section-head reveal">
+        <span class="section-kicker">Case Study</span>
+        <h2 class="section-title">施工事例</h2>
+        <p class="section-desc">照明とインテリアが変わると、空間はこう変わります</p>
+      </header>
+
+      <div class="cases-grid">
+        <article class="case-card reveal" style="--reveal-delay:0ms">
+          <div class="case-img case-img--1">
+            <div class="case-hover"><span>詳しく見る</span></div>
+          </div>
+          <div class="case-info">
+            <span class="case-tag">新築 / LDK</span>
+            <h3>光と素材が調和するリビング</h3>
+            <p>間接照明とダウンライトを組み合わせ、昼と夜で表情が変わる空間に。</p>
+          </div>
+        </article>
+
+        <article class="case-card reveal" style="--reveal-delay:130ms">
+          <div class="case-img case-img--2">
+            <div class="case-hover"><span>詳しく見る</span></div>
+          </div>
+          <div class="case-info">
+            <span class="case-tag">リノベーション / 寝室</span>
+            <h3>やわらかい光が包む寝室</h3>
+            <p>色温度を丁寧に選び、眠りにつきやすい照度に整えました。</p>
+          </div>
+        </article>
+
+        <article class="case-card reveal" style="--reveal-delay:260ms">
+          <div class="case-img case-img--3">
+            <div class="case-hover"><span>詳しく見る</span></div>
+          </div>
+          <div class="case-info">
+            <span class="case-tag">照明提案 / 玄関</span>
+            <h3>帰宅が楽しみになる玄関</h3>
+            <p>小さなスペースでも、照明ひとつで印象は大きく変わります。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="cases-more reveal">
+        <a href="#" class="btn btn--outline">施工事例をもっと見る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================
+       FAQ
+       ====================================== -->
+  <section class="faq" id="faq">
+    <div class="container container--narrow">
+      <header class="section-head reveal">
+        <span class="section-kicker">FAQ</span>
+        <h2 class="section-title">よくある質問</h2>
+      </header>
+
+      <div class="faq-list">
+        <details class="faq-item reveal" style="--reveal-delay:0ms">
+          <summary class="faq-q">
+            <span>照明だけの相談でも大丈夫ですか？</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-a">
+            <p>はい、もちろんです。照明単体のご相談も、インテリア全体のご相談も、どちらも承っています。まずはお気軽にLINEからご連絡ください。</p>
+          </div>
+        </details>
+
+        <details class="faq-item reveal" style="--reveal-delay:80ms">
+          <summary class="faq-q">
+            <span>どのタイミングで相談するのがいいですか？</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-a">
+            <p>照明の打ち合わせが始まる前、または間取りが決まったタイミングがベストです。ただし、すでに着工していても対応できる場合がありますので、まずはご相談ください。</p>
+          </div>
+        </details>
+
+        <details class="faq-item reveal" style="--reveal-delay:160ms">
+          <summary class="faq-q">
+            <span>オンラインでも相談できますか？</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-a">
+            <p>はい、LINEビデオ通話やZoomでのオンライン相談も対応しています。全国どこからでもご相談いただけます。</p>
+          </div>
+        </details>
+
+        <details class="faq-item reveal" style="--reveal-delay:240ms">
+          <summary class="faq-q">
+            <span>費用の目安を教えてください</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-a">
+            <p>ご相談内容・規模によって異なります。まずは無料でヒアリングし、内容に合わせたお見積もりをご提示します。小さなご相談でも対応していますので、お気軽にどうぞ。</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================
+       CTA / CONTACT
+       ====================================== -->
+  <section class="cta" id="contact">
+    <div class="cta-watermark" aria-hidden="true">あかりといろ</div>
+    <div class="cta-inner reveal">
+      <span class="section-kicker cta-kicker">Contact</span>
+      <h2 class="cta-title">小さな疑問でも、<br>大歓迎です</h2>
+      <p class="cta-body">
+        「照明って、ちょっと面白いかも」<br>
+        そんな気づきから、空間は変わります。<br>
+        まずはお気軽にご相談ください。
+      </p>
+      <div class="cta-buttons">
+        <a href="https://line.me/R/ti/p/" class="btn btn--line" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="20" height="20">
+            <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
+          </svg>
+          LINEで相談する
+        </a>
+        <a href="mailto:info@akari-to-iro.jp" class="btn btn--outline-dark">
+          メールで問い合わせ
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================
+       FOOTER
+       ====================================== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="logo logo--inv">
+          <span class="logo-en">akari to iro</span>
+          <span class="logo-ja">あかりといろ</span>
+        </a>
+        <p>照明とインテリアで<br>暮らしごこちをデザインします</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#services">サービス</a>
+        <a href="#cases">施工事例</a>
+        <a href="#profile">プロフィール</a>
+        <a href="#faq">よくある質問</a>
+        <a href="#contact">お問い合わせ</a>
+      </nav>
+    </div>
+    <div class="footer-copy">
+      <small>© 2024 あかりといろ. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

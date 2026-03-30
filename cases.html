@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="あかりといろの施工事例一覧。照明コーディネートとインテリア提案の実例をご紹介します。">
+  <title>施工事例｜あかりといろ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-en">akari to iro</span>
+        <span class="logo-ja">あかりといろ</span>
+      </a>
+      <nav class="header-nav">
+        <a href="services.html">サービス</a>
+        <a href="cases.html">施工事例</a>
+        <a href="profile.html">プロフィール</a>
+        <a href="contact.html#faq">よくある質問</a>
+      </nav>
+      <a href="contact.html" class="header-cta">LINEで相談する</a>
+      <button class="hamburger" id="hamburger" aria-label="メニューを開く" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav>
+      <a href="services.html"    class="mobile-link">サービス</a>
+      <a href="cases.html"       class="mobile-link">施工事例</a>
+      <a href="profile.html"     class="mobile-link">プロフィール</a>
+      <a href="contact.html#faq" class="mobile-link">よくある質問</a>
+      <a href="contact.html"     class="mobile-link mobile-link--cta">LINEで相談する</a>
+    </nav>
+  </div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero__overlay"></div>
+    <div class="page-hero__inner">
+      <nav class="page-breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Case Study</span>
+      </nav>
+      <span class="page-hero__kicker">Case Study</span>
+      <h1 class="page-hero__title">施工事例</h1>
+    </div>
+  </section>
+
+  <!-- Cases -->
+  <section class="cases" id="cases" style="padding-top:var(--s7);">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="section-desc" style="margin-top:0;">照明とインテリアが変わると、空間はこう変わります</p>
+      </header>
+
+      <!-- Filter -->
+      <div class="case-filters reveal">
+        <button class="filter-btn is-active" data-filter="all">すべて</button>
+        <button class="filter-btn" data-filter="newbuild">新築</button>
+        <button class="filter-btn" data-filter="renovation">リノベーション</button>
+        <button class="filter-btn" data-filter="lighting">照明提案</button>
+        <button class="filter-btn" data-filter="interior">インテリア</button>
+      </div>
+
+      <!-- Grid -->
+      <div class="cases-grid" id="cases-grid">
+        <article class="case-card reveal" style="--reveal-delay:0ms" data-category="newbuild">
+          <div class="case-img case-img--1"><div class="case-hover"><span>詳しく見る</span></div></div>
+          <div class="case-info">
+            <span class="case-tag">新築 / LDK</span>
+            <h3>光と素材が調和するリビング</h3>
+            <p>間接照明とダウンライトを組み合わせ、昼と夜で表情が変わる空間に。</p>
+          </div>
+        </article>
+
+        <article class="case-card reveal" style="--reveal-delay:100ms" data-category="renovation">
+          <div class="case-img case-img--2"><div class="case-hover"><span>詳しく見る</span></div></div>
+          <div class="case-info">
+            <span class="case-tag">リノベーション / 寝室</span>
+            <h3>やわらかい光が包む寝室</h3>
+            <p>色温度を丁寧に選び、眠りにつきやすい照度に整えました。</p>
+          </div>
+        </article>
+
+        <article class="case-card reveal" style="--reveal-delay:200ms" data-category="lighting">
+          <div class="case-img case-img--3"><div class="case-hover"><span>詳しく見る</span></div></div>
+          <div class="case-info">
+            <span class="case-tag">照明提案 / 玄関</span>
+            <h3>帰宅が楽しみになる玄関</h3>
+            <p>小さなスペースでも、照明ひとつで印象は大きく変わります。</p>
+          </div>
+        </article>
+
+        <article class="case-card reveal" style="--reveal-delay:0ms" data-category="interior">
+          <div class="case-img" style="background:radial-gradient(ellipse 70% 60% at 40% 52%, rgba(200,220,190,.55) 0%, transparent 60%), linear-gradient(148deg,#0E1A0C 0%,#2E4A28 42%,#5E8A52 76%,#90B882 100%);">
+            <div class="case-hover"><span>詳しく見る</span></div>
+          </div>
+          <div class="case-info">
+            <span class="case-tag">インテリア / ダイニング</span>
+            <h3>緑と木が調和するダイニング</h3>
+            <p>植物と木素材を組み合わせ、食卓が楽しくなるコーディネートに。</p>
+          </div>
+        </article>
+
+        <article class="case-card reveal" style="--reveal-delay:100ms" data-category="newbuild lighting">
+          <div class="case-img" style="background:radial-gradient(ellipse 65% 55% at 55% 45%, rgba(210,185,155,.55) 0%, transparent 60%), linear-gradient(148deg,#1C1408 0%,#4A3418 40%,#8A6840 74%,#B8966A 100%);">
+            <div class="case-hover"><span>詳しく見る</span></div>
+          </div>
+          <div class="case-info">
+            <span class="case-tag">新築 / 書斎</span>
+            <h3>集中できる落ち着いた書斎</h3>
+            <p>作業に集中できる照度と、リラックスできる間接光を両立。</p>
+          </div>
+        </article>
+
+        <article class="case-card reveal" style="--reveal-delay:200ms" data-category="renovation">
+          <div class="case-img" style="background:radial-gradient(ellipse 60% 60% at 50% 40%, rgba(185,160,210,.45) 0%, transparent 60%), linear-gradient(148deg,#120C18 0%,#2E2040 42%,#5C4880 76%,#8878A8 100%);">
+            <div class="case-hover"><span>詳しく見る</span></div>
+          </div>
+          <div class="case-info">
+            <span class="case-tag">リノベーション / 洗面</span>
+            <h3>朝の支度が気持ちいい洗面室</h3>
+            <p>鏡の左右に均一な光を配置し、メイクがしやすい明るさに。</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="reveal" style="text-align:center; font-size:.82rem; color:var(--main-light); padding-top:var(--s4);">
+        事例は随時更新していきます。最新情報は <a href="https://line.me/R/ti/p/" style="color:var(--warm);">LINE</a> でもお伝えしています。
+      </p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" style="margin-top:var(--s6);">
+    <div class="cta-watermark" aria-hidden="true">あかりといろ</div>
+    <div class="cta-inner reveal">
+      <span class="section-kicker cta-kicker">Contact</span>
+      <h2 class="cta-title">小さな疑問でも、<br>大歓迎です</h2>
+      <p class="cta-body">「照明って、ちょっと面白いかも」<br>そんな気づきから、空間は変わります。<br>まずはお気軽にご相談ください。</p>
+      <div class="cta-buttons">
+        <a href="https://line.me/R/ti/p/" class="btn btn--line" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+          LINEで相談する
+        </a>
+        <a href="contact.html" class="btn btn--outline-dark">お問い合わせフォーム</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo logo--inv">
+          <span class="logo-en">akari to iro</span>
+          <span class="logo-ja">あかりといろ</span>
+        </a>
+        <p>照明とインテリアで<br>暮らしごこちをデザインします</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="services.html">サービス</a>
+        <a href="cases.html">施工事例</a>
+        <a href="profile.html">プロフィール</a>
+        <a href="contact.html">お問い合わせ</a>
+      </nav>
+    </div>
+    <div class="footer-copy"><small>© 2024 あかりといろ. All rights reserved.</small></div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Case study filter
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const caseCards  = document.querySelectorAll('#cases-grid .case-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+
+        const filter = btn.dataset.filter;
+        caseCards.forEach(card => {
+          const cat  = card.dataset.category || '';
+          const show = filter === 'all' || cat.includes(filter);
+          card.style.transition    = 'opacity .4s ease, transform .4s ease';
+          card.style.opacity       = show ? '1' : '0.18';
+          card.style.transform     = show ? '' : 'scale(0.97)';
+          card.style.pointerEvents = show ? '' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
